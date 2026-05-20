@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Arathy Pradeep | AI & Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Arathy Pradeep, Support Engineer specializing in Generative AI, Computer Vision, RAG systems, and Machine Learning. Showcasing AI agents, chatbots, and smart surveillance projects.">
+    <meta name="keywords" content="Arathy Pradeep, AI Engineer, Machine Learning, Computer Vision, Generative AI, RAG, Python Developer, Portfolio, Keltron">
+    <meta name="author" content="Arathy Pradeep">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Arathy Pradeep | AI & Software Engineer Portfolio">
+    <meta property="og:description" content="Support Engineer specializing in Generative AI, Computer Vision, RAG systems, and Machine Learning.">
+    <meta property="og:image" content="assets/ai_avatar.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Arathy Pradeep | AI & Software Engineer Portfolio">
+    <meta property="twitter:description" content="Support Engineer specializing in Generative AI, Computer Vision, RAG systems, and Machine Learning.">
+    <meta property="twitter:image" content="assets/ai_avatar.png">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>Arathy<span class="logo-accent">.P /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" id="nav-home">Home</a>
+                <a href="#about" class="nav-link" id="nav-about">About</a>
+                <a href="#experience" class="nav-link" id="nav-experience">Experience</a>
+                <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+                <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
+                <a href="#certifications" class="nav-link" id="nav-certifications">Certificates</a>
+                <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="assets/Resume.pdf" class="btn btn-secondary btn-sm resume-btn" download id="download-resume-nav">
+                    <i class="fa-solid fa-download"></i> Resume
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="badge" id="hero-badge">AI & Intelligent Automation</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Arathy Pradeep</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build <span id="typewriter-text" class="typewriter"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Support Engineer with hands-on expertise in deploying production-grade Generative AI, Computer Vision, NLP, and RAG systems. Passionate about linking advanced machine learning models to solving real-world government and enterprise challenges.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" id="view-work-btn">
+                            View My Work <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline" id="contact-hero-btn">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-wrapper">
+                        <img src="assets/ai_avatar.png" alt="AI Neural Networks Abstract Illustration" class="visual-img" id="hero-avatar-img">
+                        <div class="glow-orb glow-1"></div>
+                        <div class="glow-orb glow-2"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about" aria-label="Scroll down to About section">
+                    <i class="fa-solid fa-chevron-down bounce-animation"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">About Me</span></h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3 class="about-heading">Translating Theoretical AI into Real-World Deployments</h3>
+                        <p>
+                            I hold an <strong>M.Sc. in Electronics with a Specialization in Artificial Intelligence</strong> from the University of Kerala (GPA 8.82/10), which provided me with a strong mathematical and computational foundation.
+                        </p>
+                        <p>
+                            My professional journey spans from working with microcontrollers and IoT systems to deploying multi-agent LLM systems and vision-language models (VLMs) in the public sector. Currently, as a <strong>Support Engineer at Keltron</strong> (via CRUX / Armtech), I work on smart video analytics and conversational RAG bots for Kerala government departments.
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <span class="stat-num" id="stat-exp">2+</span>
+                                <span class="stat-label">Years of AI Work & Internships</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-num" id="stat-proj">6+</span>
+                                <span class="stat-label">Production & Research Projects</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-num" id="stat-gpa">8.82</span>
+                                <span class="stat-label">M.Sc. AI GPA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-info">
+                        <div class="info-card">
+                            <h4 class="info-card-title">Quick Information</h4>
+                            <ul class="info-list">
+                                <li>
+                                    <span class="info-label"><i class="fa-solid fa-envelope info-icon"></i> Email:</span>
+                                    <span class="info-value"><a href="mailto:arathypradeep999@gmail.com">arathypradeep999@gmail.com</a></span>
+                                </li>
+                                <li>
+                                    <span class="info-label"><i class="fa-solid fa-phone info-icon"></i> Phone:</span>
+                                    <span class="info-value"><a href="tel:+919778151382">+91 9778151382</a></span>
+                                </li>
+                                <li>
+                                    <span class="info-label"><i class="fa-solid fa-map-location-dot info-icon"></i> Location:</span>
+                                    <span class="info-value">Kerala, India</span>
+                                </li>
+                                <li>
+                                    <span class="info-label"><i class="fa-solid fa-briefcase info-icon"></i> Current Role:</span>
+                                    <span class="info-value">Support Engineer @ Keltron</span>
+                                </li>
+                            </ul>
+                            <div class="social-links">
+                                <a href="https://linkedin.com/in/arathy-pradeep" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://github.com/arathypradeep" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Professional Experience</span></h2>
+                <div class="timeline">
+                    <!-- Keltron -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">May 2025 - Present</div>
+                        <div class="timeline-content">
+                            <h3 class="role-title">Support Engineer</h3>
+                            <h4 class="company-name">Keltron (Govt. of Kerala Undertaking) via CRUX / Armtech</h4>
+                            <p class="location"><i class="fa-solid fa-map-pin"></i> Trivandrum, Kerala</p>
+                            <ul class="experience-points">
+                                <li>Designed and developed an AI-powered multilingual chatbot for Kerala Government welfare services, enabling citizens to query schemes, policies, and eligibility via natural language.</li>
+                                <li>Implemented Retrieval-Augmented Generation (RAG) using LlamaIndex and ChromaDB, integrating Large Language Models (LLMs) to handle complex domain-specific questions.</li>
+                                <li>Automated pension application workflows via digital document submission, significantly accelerating manual verification timelines.</li>
+                                <li>Integrated Bhashini API for regional language speech-to-text, text-to-speech, and translations (Malayalam, Hindi, English).</li>
+                                <li>Developed camera-based surveillance monitoring pipelines using Computer Vision and Vision-Language Models (BLIP, LLaVA) for real-time scenario matching and anomaly logging.</li>
+                                <li>Utilized Gemini Flash to build automated document digitization systems for extraction of handwritten government forms.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Aivariant -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Oct 2024 - Apr 2025</div>
+                        <div class="timeline-content">
+                            <h3 class="role-title">Data Science Intern</h3>
+                            <h4 class="company-name">Aivariant</h4>
+                            <p class="location"><i class="fa-solid fa-map-pin"></i> Bangalore, Karnataka (Remote)</p>
+                            <ul class="experience-points">
+                                <li>Collaborated on building machine learning regression models for solar power generation forecasting and classification models for customer churn prediction.</li>
+                                <li>Designed and implemented interactive Streamlit dashboards to visualize predictions and present model metrics to business stakeholders.</li>
+                                <li>Performed time-series data preprocessing, data alignment, feature engineering, and hyperparameter tuning to optimize model reliability.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Maklab -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Apr 2024 - Jul 2024</div>
+                        <div class="timeline-content">
+                            <h3 class="role-title">AIoT Intern</h3>
+                            <h4 class="company-name">Maklab Innovations</h4>
+                            <p class="location"><i class="fa-solid fa-map-pin"></i> Trivandrum, Kerala</p>
+                            <ul class="experience-points">
+                                <li>Developed Convolutional Neural Networks (CNN) for AI-driven embedded applications integrated onto microcontrollers.</li>
+                                <li>Worked on hardware integration projects using Raspberry Pi, ESP32, and Arduino systems for sensor reading and robotic control.</li>
+                                <li>Mentored student groups and conducted workshops teaching robotics fundamentals and IoT basics.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Featured Projects</span></h2>
+                
+                <!-- Filter Tabs -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+                    <button class="filter-btn" data-filter="agent" id="filter-agent">Agentic & Gen AI</button>
+                    <button class="filter-btn" data-filter="vision" id="filter-vision">Computer Vision</button>
+                    <button class="filter-btn" data-filter="ml" id="filter-ml">ML & IoT</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1: Kelgent AI Agents -->
+                    <div class="project-card" data-category="agent">
+                        <div class="project-card-header">
+                            <span class="project-category"><i class="fa-solid fa-robot"></i> Agentic AI</span>
+                            <span class="project-date">Feb 2025 - Present</span>
+                        </div>
+                        <h3 class="project-title">Kelgent AI Agents</h3>
+                        <p class="project-desc">
+                            Intelligent Interview & Meeting platform conducting adaptive technical interviews with real-time question generation, response evaluation, emotion detection, and transcription.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>Ollama LLM</span>
+                            <span>PostgreSQL</span>
+                            <span>ChromaDB</span>
+                            <span>WebSockets</span>
+                            <span>Selenium</span>
+                        </div>
+                        <button class="btn btn-text project-details-trigger" data-project="kelgent" id="details-kelgent">
+                            Read Case Study <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Project 2: Kelli Chatbot -->
+                    <div class="project-card" data-category="agent">
+                        <div class="project-card-header">
+                            <span class="project-category"><i class="fa-solid fa-comments"></i> Conversational AI</span>
+                            <span class="project-date">Jul 2025 - Dec 2025</span>
+                        </div>
+                        <h3 class="project-title">Kelli - Government Services Chatbot</h3>
+                        <p class="project-desc">
+                            A production-grade chatbot platform for government services, implementing RAG architecture across thousands of policies with automatic LLM fallback mechanisms.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>LlamaIndex</span>
+                            <span>Gemini API</span>
+                            <span>Whisper Speech</span>
+                            <span>Docker</span>
+                            <span>dlib</span>
+                        </div>
+                        <button class="btn btn-text project-details-trigger" data-project="kelli" id="details-kelli">
+                            Read Case Study <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Project 3: Smart Video Event Detection -->
+                    <div class="project-card" data-category="vision">
+                        <div class="project-card-header">
+                            <span class="project-category"><i class="fa-solid fa-eye"></i> Computer Vision</span>
+                            <span class="project-date">May 2025 - Jul 2025</span>
+                        </div>
+                        <h3 class="project-title">Smart Video Event Detection</h3>
+                        <p class="project-desc">
+                            Flask-based multi-stream RTSP and webcam event detection utilizing Vision-Language Models to detect context-specific anomalies with clip logging and video buffer recording.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>LLaVA</span>
+                            <span>BLIP</span>
+                            <span>OpenCV</span>
+                            <span>PostgreSQL</span>
+                            <span>GPU APIs</span>
+                        </div>
+                        <button class="btn btn-text project-details-trigger" data-project="surveillance" id="details-surveillance">
+                            Read Case Study <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Project 4: Customer Churn Prediction -->
+                    <div class="project-card" data-category="ml">
+                        <div class="project-card-header">
+                            <span class="project-category"><i class="fa-solid fa-chart-line"></i> Data Science</span>
+                            <span class="project-date">2024</span>
+                        </div>
+                        <h3 class="project-title">Customer Churn & Solar Forecasting</h3>
+                        <p class="project-desc">
+                            Developed solar power generation forecasting models and a Naive Bayes customer churn classifier (90% accuracy) displayed on interactive Streamlit dashboards.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Scikit-learn</span>
+                            <span>Streamlit</span>
+                        </div>
+                        <button class="btn btn-text project-details-trigger" data-project="churn" id="details-churn">
+                            Read Case Study <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Project 5: AIoT Smart Agriculture -->
+                    <div class="project-card" data-category="ml">
+                        <div class="project-card-header">
+                            <span class="project-category"><i class="fa-solid fa-seedling"></i> AIoT</span>
+                            <span class="project-date">2024</span>
+                        </div>
+                        <h3 class="project-title">AIoT Agriculture System</h3>
+                        <p class="project-desc">
+                            Smart agriculture monitor integrating sensors and a CNN-based (VGG16) nutrient deficiency identifier to help farmers monitor and optimize growing conditions.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Keras</span>
+                            <span>VGG16</span>
+                            <span>Raspberry Pi</span>
+                            <span>IoT Sensors</span>
+                        </div>
+                        <button class="btn btn-text project-details-trigger" data-project="iot-agri" id="details-iot-agri">
+                            Read Case Study <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Project 6: Advanced Deep Learning Models -->
+                    <div class="project-card" data-category="ml">
+                        <div class="project-card-header">
+                            <span class="project-category"><i class="fa-solid fa-brain"></i> Deep Learning</span>
+                            <span class="project-date">2024</span>
+                        </div>
+                        <h3 class="project-title">Explainable AI & Deep Learning</h3>
+                        <p class="project-desc">
+                            Research and implementation of advanced neural network architectures (LSTM, Transformers) featuring model interpretability via SHAP, LIME, and Grad-CAM.
+                        </p>
+                        <div class="project-tags">
+                            <span>TensorFlow</span>
+                            <span>Keras</span>
+                            <span>SHAP</span>
+                            <span>LIME</span>
+                            <span>Grad-CAM</span>
+                            <span>Numpy</span>
+                        </div>
+                        <button class="btn btn-text project-details-trigger" data-project="xai" id="details-xai">
+                            Read Case Study <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Modals (Popups for Case Studies) -->
+        <div class="modal-overlay" id="project-modal">
+            <div class="modal-content">
+                <button class="modal-close" id="modal-close-btn" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+                <div class="modal-body" id="modal-body-content">
+                    <!-- Dynamically populated via JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Technical Skills</span></h2>
+                <div class="skills-grid">
+                    <!-- Column 1: Core Languages & Libraries -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title"><i class="fa-solid fa-code"></i> Languages & Frameworks</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">Python</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">SQL</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">C++</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Flask / Streamlit</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">TensorFlow / PyTorch</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Machine Learning & AI -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title"><i class="fa-solid fa-microchip"></i> Machine Learning & AI</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">RAG (Retrieval-Augmented Gen)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Large Language Models (LLMs)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Agentic Workflows</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Natural Language Processing (NLP)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Deep Neural Networks (CNNs/LSTMs)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Computer Vision & AIoT -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title"><i class="fa-solid fa-camera"></i> Vision & Hardware</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">OpenCV & Digital Image Processing</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">YOLO Real-time Object Detection</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Vision-Language Models (LLaVA/BLIP)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Optical Character Recognition (OCR)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">IoT Integration (RPi, ESP32, Arduino)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Databases, Cloud & Dev Tools -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title"><i class="fa-solid fa-server"></i> Databases & Dev Tools</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">PostgreSQL / SQLite</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Vector Databases (ChromaDB)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Docker Containerization</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Git & Version Control</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">AWS Cloud Essentials</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Professional Certifications</span></h2>
+                <div class="certifications-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card">
+                        <div class="cert-icon-container">
+                            <i class="fa-solid fa-certificate cert-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Artificial Intelligence Certification</h3>
+                        <p class="cert-issuer">ExcelR - Data Science and Data Analyst Solutions</p>
+                        <div class="cert-meta">
+                            <span class="cert-date"><i class="fa-solid fa-calendar-day"></i> Nov 2025</span>
+                            <span class="cert-location"><i class="fa-solid fa-location-dot"></i> Bangalore, India</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card">
+                        <div class="cert-icon-container">
+                            <i class="fa-solid fa-chart-pie cert-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Data Science Certification</h3>
+                        <p class="cert-issuer">ExcelR - Data Science and Data Analyst Solutions</p>
+                        <div class="cert-meta">
+                            <span class="cert-date"><i class="fa-solid fa-calendar-day"></i> Feb 2025</span>
+                            <span class="cert-location"><i class="fa-solid fa-location-dot"></i> Bangalore, India</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card">
+                        <div class="cert-icon-container">
+                            <i class="fa-solid fa-graduation-cap cert-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Deep Learning A-Z: Neural Networks</h3>
+                        <p class="cert-issuer">Udemy (AI & ChatGPT Prize Endorsement)</p>
+                        <div class="cert-meta">
+                            <span class="cert-date"><i class="fa-solid fa-calendar-day"></i> Nov 2024</span>
+                            <span class="cert-location"><i class="fa-solid fa-globe"></i> E-Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="text-gradient">Get In Touch</span></h2>
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h3>Let's Collaborate!</h3>
+                        <p>I am always open to discussing new opportunities, building intelligent systems, or collaborating on innovative research in computer vision, conversational AI, and IoT hardware.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method-card">
+                                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="method-details">
+                                    <span>Email Me</span>
+                                    <a href="mailto:arathypradeep999@gmail.com">arathypradeep999@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-method-card">
+                                <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="method-details">
+                                    <span>Call Me</span>
+                                    <a href="tel:+919778151382">+91 9778151382</a>
+                                </div>
+                            </div>
+                            <div class="contact-method-card">
+                                <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="method-details">
+                                    <span>Location</span>
+                                    <span>Kerala, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-panel">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Name</label>
+                                    <input type="text" id="form-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Email</label>
+                                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                    <input type="text" id="form-subject" placeholder="Project Opportunity" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Let's build something amazing together..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="form-submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                            <div id="form-feedback" class="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Arathy Pradeep. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/arathy-pradeep" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/arathypradeep" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
